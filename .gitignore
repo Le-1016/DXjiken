@@ -221,3 +221,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Experimental data
+data/
+logs/
+*.csv
+
+# Tableau
+*.hyper
+*.twbx
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
