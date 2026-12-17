@@ -1,0 +1,8 @@
+requests
+python-dotenv
+pyserial
+pandas
+openpyxl
+fastapi
+uvicorn
+websockets

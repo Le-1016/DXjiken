@@ -244,3 +244,24 @@ logs/
 # OS
 .DS_Store
 Thumbs.db
+
+# SQLite
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Tableau
+*.twb
+*.tds
+*.tdsx
+
+# Runtime
+*.log
+
+# API credentials
+.env
+.env.*
+*.env
+!.env.example
