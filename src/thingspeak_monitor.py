@@ -3,6 +3,7 @@ import time
 import subprocess
 from pathlib import Path
 from datetime import datetime
+from database import save_csv
 
 ROOT = Path(__file__).resolve().parents[1]
 READER = ROOT / "src" / "thingspeak_reader.py"
@@ -27,11 +28,10 @@ try:
                 timeout=60
             )
 
-        except subprocess.TimeoutExpired:
-            print("[ERROR] 通信タイムアウト")
+            save_csv()
 
-        except subprocess.CalledProcessError:
-            print("[ERROR] データ取得失敗")
+        except Exception as e:
+            print(f"[ERROR] {e}")
 
         elapsed = time.monotonic() - start
         time.sleep(max(0, INTERVAL - elapsed))
